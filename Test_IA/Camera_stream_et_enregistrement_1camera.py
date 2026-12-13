@@ -8,9 +8,9 @@ from ultralytics import YOLO
 #Fait tourner le modèle YOLO en direct
 #Et enregistre les vidéos brutes et annotées dans le dossier "enregistrements"
 
-MODEL = "best_1h.pt"
+MODEL = "yolo26s_v1.pt"
 model = YOLO(MODEL)
-url = "http://10.170.243.130:81/stream"
+url = "http://10.249.34.130:81/stream"
 cap = cv2.VideoCapture(0)   # 0 = webcam du PC ; remplacer par url pour l'ESP32
 
 FPS_ENREG = 15              # fps des vidéos enregistrées (à ajuster, voir plus bas)

@@ -1,0 +1,8 @@
+envia/
+enregistrement/
+captures/
+__pycache__/
+*.avi
+*.mp4
+*.csv
+*.html

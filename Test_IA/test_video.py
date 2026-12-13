@@ -7,15 +7,15 @@ from ultralytics import YOLO
 # et enregistre une vidéo annotée avec les boîtes de détection.
 
 # ---------- RÉGLAGES ----------
-VIDEO_ENTREE = r"esp32.mp4"      # la vidéo à analyser
-MODELE = "best2.pt"
+VIDEO_ENTREE = r"cam0_640x480_recadrer.mp4"      # la vidéo à analyser
+MODELE = "bestmatheus.pt"
 CONF = 0.6
-SUIVI = False                       # True = ajoute les ID de suivi (ByteTrack)
+SUIVI = True                      # True = ajoute les ID de suivi (ByteTrack)
 APERCU = True                       # True = affiche la vidéo pendant le traitement ('q' pour arrêter)
 # ------------------------------
 
 entree = Path(VIDEO_ENTREE)
-sortie = entree.with_name(f"{entree.stem}_annote_VDE_{MODELE}.mp4")
+sortie = entree.with_name(f"{entree.stem}_annote_VDE_bas_{MODELE}.mp4")
 
 model = YOLO(MODELE)
 cap = cv2.VideoCapture(str(entree))
